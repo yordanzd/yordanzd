@@ -67,13 +67,6 @@ I'm a software and game development student from Holguín, Cuba.
 | [**CuDownloader**](https://github.com/yordanzd/CuDownloader) | YouTube video, playlist, and audio downloader with an intuitive CLI, quality selection, and download history. | Python · yt-dlp |
 | [**NADIR**](https://github.com/yordanzd/Nadir_Game) | First-person psychological horror game set in an abandoned hospital, built around a five-loop narrative. | GDScript · Godot |
 
-<div align="center">
-
-[![CuDownloader](https://github-readme-stats.vercel.app/api/pin/?username=yordanzd&repo=CuDownloader&theme=tokyonight&hide_border=true)](https://github.com/yordanzd/CuDownloader)
-[![NADIR](https://github-readme-stats.vercel.app/api/pin/?username=yordanzd&repo=Nadir_Game&theme=tokyonight&hide_border=true)](https://github.com/yordanzd/Nadir_Game)
-
-</div>
-
 ---
 
 ## 📊 GitHub Statistics
