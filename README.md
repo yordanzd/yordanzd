@@ -73,11 +73,11 @@ I'm a software and game development student from Holguín, Cuba.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yordanzd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yordanzd&theme=tokyonight)
 
 ![Streak](https://streak-stats.demolab.com?user=yordanzd&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yordanzd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yordanzd&theme=tokyonight)
 
 </div>
 
